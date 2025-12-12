@@ -1,4 +1,4 @@
-# ESP8266 Sensor Monitor  
+# ESP8266 AirInfo Telegram 
 A compact environmental monitoring system based on **ESP8266**, **DHT11**, **SSD1306 OLED**, and **Telegram Bot API**.  
 The device displays live temperature and humidity data on the OLED screen and can automatically send updates to Telegram.
 
